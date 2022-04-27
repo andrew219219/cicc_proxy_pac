@@ -1,5 +1,5 @@
-var BJPROXY2 = 'HTTP bjproxy2.cicc.group:8080';
-var HKPROXY = 'HTTP hkproxy.cicc.group:8080';
+var BJPROXY2 = 'PROXY bjproxy2.cicc.group:8080';
+var HKPROXY = 'PROXY hkproxy.cicc.group:8080';
 
 target = ['DIRECT', BJPROXY2, HKPROXY]
 
@@ -6042,14 +6042,15 @@ var rules = [
 ];
 
 function FindProxyForURL(url, host) {
-    return findTarget(url, host);
+    t = findTarget(url, host);
+    return t;
 }
 
 function findTarget(url, host) {
     for (var i = 0; i < rules.length; i++) {
         for (var j = 0; j < rules[i].length; j++) {
             rule = rules[i][j];
-            if (host.endsWith('.' + lastRule)) {
+            if (host.endsWith('.' + rule)) {
                 return target[i % 3];
             }
         }
