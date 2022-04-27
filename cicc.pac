@@ -6050,7 +6050,7 @@ function findTarget(url, host) {
     for (var i = 0; i < rules.length; i++) {
         for (var j = 0; j < rules[i].length; j++) {
             rule = rules[i][j];
-            if (host.endsWith('.' + rule)) {
+            if (host == rule || host.endsWith('.' + rule)) {
                 return target[i % 3];
             }
         }
