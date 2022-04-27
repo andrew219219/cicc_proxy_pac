@@ -6055,7 +6055,7 @@ function findTarget(url, host) {
             }
         }
     }
-    return 'DIRECT';
+    return bjproxy2;
 }
 
 // REF: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith
