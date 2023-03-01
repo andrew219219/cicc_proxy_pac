@@ -1,5 +1,3 @@
-#var BJPROXY2 = 'PROXY bjproxy2.cicc.group:8080';
-#var HKPROXY = 'PROXY hkproxy.cicc.group:8080';
 var BJPROXY2 = 'SOCKS bjproxy2.cicc.group:8090';
 var HKPROXY = 'SOCKS hkproxy.cicc.group:1080';
 
