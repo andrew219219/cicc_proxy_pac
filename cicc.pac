@@ -7300,7 +7300,7 @@ var FindProxyForURL = function(init, profiles) {
     "+HKProxy": function(url, host, scheme) {
         "use strict";
         if (/^127\.0\.0\.1$/.test(host) || /^::1$/.test(host) || /^localhost$/.test(host)) return "DIRECT";
-        return "PROXY hkproxy.cicc.group:8080";
+        return "PROXY 192.168.8.26:8080";
     },
     "+BJProxy2": function(url, host, scheme) {
         "use strict";
