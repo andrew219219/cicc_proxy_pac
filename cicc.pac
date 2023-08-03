@@ -11,13 +11,13 @@ var FindProxyForURL = function(init, profiles) {
 }("+CICC_AUTO", {
     "+CICC_AUTO": function(url, host, scheme) {
         "use strict";
-        if (/(?:^|\.)huggingface\.co$/.test(host)) return "+HKProxy";
         if (/(?:^|\.)cicc\.group$/.test(host)) return "DIRECT";
         if (/(?:^|\.)cicc\.com\.cn$/.test(host)) return "DIRECT";
         if (/(?:^|\.)cicconline\.com$/.test(host)) return "DIRECT";
         if (/(?:^|\.)cicccloud\.com$/.test(host)) return "DIRECT";
         if (/(?:^|\.)cicc\.io$/.test(host)) return "DIRECT";
         if (/^10\..*\..*\./.test(host)) return "DIRECT";
+        if (/(?:^|\.)huggingface\.co$/.test(host)) return "+HKProxy";
         if (/(?:^|\.)poecdn\.net$/.test(host)) return "+HKProxy";
         if (/(?:^|\.)chatpdf\.com$/.test(host)) return "+HKProxy";
         return "+__ruleListOf_CICC_AUTO";
