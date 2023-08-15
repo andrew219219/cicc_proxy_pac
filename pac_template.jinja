@@ -1,0 +1,8 @@
+function FindProxyForURL(url, host) {
+
+{% for (host, proxy) in proxy_list %}
+    if (shExpMatch(host, "{{ host }}")) return "{{ proxy }}";
+{% endfor %}
+
+return "{{ default_proxy }}";
+}
